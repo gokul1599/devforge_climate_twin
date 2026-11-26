@@ -1,0 +1,76 @@
+{
+  "presets": [
+    {
+      "id": "2020_peak_monsoon",
+      "label": "Peak Monsoon Active (2020-07-15)",
+      "source_date": "2020-07-15",
+      "window_dates": [
+        "2020-07-13",
+        "2020-07-14",
+        "2020-07-15"
+      ],
+      "doy": 197,
+      "doy_sincos": [
+        -0.24702218048093527,
+        -0.9690098257244063
+      ],
+      "season": "Southwest Monsoon Peak",
+      "description": "Strong cross-equatorial monsoon flow with active rainfall belt over central India and the west coast.",
+      "dataset_source": "ERA5 / WeatherBench 2 validation archive (india_climate_train.nc, 1-deg 32x36)"
+    },
+    {
+      "id": "2020_monsoon_onset",
+      "label": "Monsoon Onset Phase (2020-06-15)",
+      "source_date": "2020-06-15",
+      "window_dates": [
+        "2020-06-13",
+        "2020-06-14",
+        "2020-06-15"
+      ],
+      "doy": 167,
+      "doy_sincos": [
+        0.26366549272800704,
+        -0.9646141756912435
+      ],
+      "season": "Monsoon Onset",
+      "description": "Early southwest monsoon progression advancing across peninsular India and the Bay of Bengal.",
+      "dataset_source": "ERA5 / WeatherBench 2 validation archive (india_climate_train.nc, 1-deg 32x36)"
+    },
+    {
+      "id": "2021_mid_monsoon",
+      "label": "2021 Mid-Monsoon (2021-07-15)",
+      "source_date": "2021-07-15",
+      "window_dates": [
+        "2021-07-13",
+        "2021-07-14",
+        "2021-07-15"
+      ],
+      "doy": 196,
+      "doy_sincos": [
+        -0.23030567023061196,
+        -0.973118337233262
+      ],
+      "season": "Active Monsoon",
+      "description": "Mid-July 2021 synoptic state with deep atmospheric moisture across the Core Monsoon Zone.",
+      "dataset_source": "ERA5 / WeatherBench 2 validation archive (india_climate_train.nc, 1-deg 32x36)"
+    },
+    {
+      "id": "2021_withdrawal",
+      "label": "Post-Monsoon Transition (2021-10-05)",
+      "source_date": "2021-10-05",
+      "window_dates": [
+        "2021-10-03",
+        "2021-10-04",
+        "2021-10-05"
+      ],
+      "doy": 278,
+      "doy_sincos": [
+        -0.9973249731081555,
+        0.07309512989807776
+      ],
+      "season": "Retreating Monsoon",
+      "description": "Early October withdrawal transition with shifting winds and lingering southern precipitation.",
+      "dataset_source": "ERA5 / WeatherBench 2 validation archive (india_climate_train.nc, 1-deg 32x36)"
+    }
+  ]
+}
